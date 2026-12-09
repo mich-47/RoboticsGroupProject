@@ -1,0 +1,86 @@
+# ---------------- settings ----------------
+pathwidth 6
+
+# ---------------- paths (PLACEHOLDER, trace real ones, see below) ----------------
+# node <name> <x> <y>
+node reception 150 320
+node amphi 150 583
+node hutton 195 710
+node forum 195 865
+
+# edge <node> <node>
+edge reception amphi
+edge amphi hutton
+edge hutton forum
+
+# ---------------- start ----------------
+# start <x> <y> <heading in degrees; 90 = facing down the screen>
+start 150 320 90
+
+# ---------------- rooms: room <name> <x> <y> <radius> ----------------
+# North
+room Glasshouse 291 18 20
+room ASE_Services 276 86 20
+room Nexus 574 205 25
+room Main_Reception 147 298 25
+room Automotive_Centre 388 295 25
+room Spectra 476 365 25
+room Hillside_House 354 383 20
+room LRC_Annex 654 409 20
+
+# West / central academic
+room Hertfordshire_International_College 421 527 25
+room Amphitheatre 132 583 25
+room Hutton_Lawn 110 677 20
+room Hutton_Hub 216 707 25
+room UH_Day_Nursery 86 790 20
+room Ele_House 237 806 20
+room The_Forum 201 883 25
+room The_Key 330 819 20
+
+# Centre
+room The_Oval 747 541 25
+room Artificial_Football_Pitch 658 607 25
+
+# Bellingham and Spalding (several blocks share a name, rename as you like)
+room Bellingham_1 753 244 15
+room Bellingham_2 829 293 15
+room Bellingham_3 738 376 15
+room Bellingham_4 814 418 15
+room Bellingham_Common 736 472 15
+room Spalding_1 916 299 15
+room Spalding_2 1014 309 15
+room Spalding_3 1015 380 15
+room Spalding_4 931 420 15
+room Spalding_Common 865 462 15
+
+# Maclean
+room Maclean_Court_1 1041 500 15
+room Maclean_Common 952 552 15
+room Maclean_Court_2 1048 628 15
+
+# Newton
+room Newton_Common 886 719 15
+room Newton_Court_1 1034 729 15
+room Newton_Court_2 888 753 15
+room Newton_Court_3 906 821 15
+room Newton_Court_4 998 823 15
+
+# Schofield
+room Schofield_Common 742 730 15
+room Schofield_Court_1 708 766 15
+room Schofield_Court_2 777 829 15
+
+# Telford
+room Telford_M 545 770 15
+room Telford_C 633 813 15
+room Telford_J 509 821 15
+room Telford_F 545 861 15
+room Telford_D 636 860 15
+
+# Car parks (remove the # to use them)
+# room Car_Park_F 160 113 20
+# room Car_Park_G 470 91 20
+# room Car_Park_H 447 193 20
+# room Car_Park_M 197 1075 20
+# room Car_Park_R 1028 871 20

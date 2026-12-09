@@ -1,0 +1,51 @@
+tag,name,kind,floor,x_m,y_m
+LIFT-N-0,Lift N,lift,0,30.17,69.51
+LIFT-W-0,Lift W,lift,0,11.90,48.65
+SP0006,SP0006,room,0,7.07,66.57
+SP0011,SP0011,room,0,32.83,55.51
+SP0019,SP0019,room,0,17.50,39.62
+SP0030,SP0030,room,0,20.58,17.29
+SP0036,SP0036,room,0,18.90,5.74
+WC0A,Toilets Accessible L0,toilet,0,38.36,65.10
+WC0G,Toilets Gender Neutral L0,toilet,0,37.66,15.96
+CAFE0,Cafe SPECTRA,cafe,0,14.49,61.74
+WATER0,Water Refill Point,water,0,11.69,53.34
+LIFT-N-1,Lift N,lift,1,30.14,69.55
+LIFT-W-1,Lift W,lift,1,11.80,48.90
+SP1004,SP1004,room,1,8.29,66.68
+SP1006,SP1006,room,1,8.44,56.18
+SP1013,SP1013,room,1,33.57,59.12
+SP1029,SP1029,room,1,35.60,29.72
+SP1030B,SP1030B,room,1,21.32,21.60
+WC1G,Toilets Gender Neutral L1,toilet,1,11.73,30.77
+WC1F,Toilets Female L1,toilet,1,37.70,16.14
+LIFT-N-2,Lift N,lift,2,30.17,69.55
+LIFT-W-2,Lift W,lift,2,11.83,48.90
+SP2004,SP2004,room,2,8.61,66.68
+SP2010,SP2010,room,2,8.05,52.33
+SP2011,SP2011,room,2,33.88,59.19
+SP2015,SP2015,room,2,34.02,49.74
+SP2023,SP2023,room,2,32.83,28.32
+WC2M,Toilets Male L2,toilet,2,36.68,65.14
+WC2G,Toilets Gender Neutral L2,toilet,2,12.04,30.84
+WC2F,Toilets Female L2,toilet,2,38.85,16.49
+LIFT-N-3,Lift N,lift,3,30.14,69.51
+LIFT-W-3,Lift W,lift,3,11.80,48.93
+SP3004,SP3004,room,3,8.65,66.57
+SP3010,SP3010,room,3,8.37,52.15
+SP3011,SP3011,room,3,33.43,59.01
+SP3025,SP3025,room,3,33.57,40.25
+SP3031,SP3031,room,3,33.57,20.86
+WC3A,Toilets Accessible L3,toilet,3,36.79,64.96
+WC3G,Toilets Gender Neutral L3,toilet,3,11.66,30.73
+WC3F,Toilets Female L3,toilet,3,38.75,16.45
+LIFT-N-4,Lift N,lift,4,30.17,69.51
+LIFT-W-4,Lift W,lift,4,11.83,48.79
+SP4004,SP4004,room,4,8.40,66.64
+SP4012,SP4012,room,4,6.65,52.15
+SP4013,SP4013,room,4,36.40,59.08
+SP4025,SP4025,room,4,30.80,36.12
+SP4035,SP4035,room,4,34.37,20.51
+WC4M,Toilets Male L4,toilet,4,36.68,65.03
+WC4G,Toilets Gender Neutral L4,toilet,4,11.76,30.73
+WC4F,Toilets Female L4,toilet,4,37.59,16.10

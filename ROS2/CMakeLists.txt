@@ -1,0 +1,3 @@
+add_library(ROS2 INTERFACE)
+target_include_directories(ROS2 INTERFACE include)
+target_compile_features(ROS2 INTERFACE cxx_std_17)

@@ -1,0 +1,6 @@
+   file(GLOB SIM_SOURCES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp")
+   add_library(sim STATIC ${SIM_SOURCES})
+   target_include_directories(sim PUBLIC include)
+   target_compile_features(sim PUBLIC cxx_std_17)
+   target_compile_definitions(sim PRIVATE SIM_ASSETS_DIR="${CMAKE_SOURCE_DIR}/assets")
+   target_link_libraries(sim PUBLIC ROS2 PUBLIC user32 gdi32 gdiplus)

@@ -1,0 +1,38 @@
+# Spectra, level 1. Indoor floor plan: walls can be passed through,
+# holes (pure white areas) and stairs are danger zones where the robot dies.
+mode indoor
+floor 1
+
+# PLACEHOLDER scale: metres per picture pixel. Change this (the same value in all five
+# spectra files) once you know one real length on the plan, for example a corridor width.
+metres_per_pixel 0.07
+
+# The pixel that is building coordinate (0, 0), so the lifts line up on every floor.
+origin_px -10.5 1024.5
+# PLACEHOLDER: direction of the top of the picture, degrees clockwise from north.
+north_deg 0
+
+robot_radius_m 0.3
+scan_range_m 10
+keyboard_speed 2
+
+# stairs x0 y0 x1 y1   (danger zone). Add "safe x y r" lines to cancel a mistake.
+stairs 454 13 564 76
+stairs 308 205 330 304
+stairs 102 396 119 482
+stairs 462 822 572 884
+
+# lift id x y radius tag
+lift N 420 31 16 LIFT-N-1
+lift W 158 326 26 LIFT-W-1
+
+# room name x y radius tag   (rooms: the robot can pass through walls)
+room SP1004 108 72 22 SP1004
+room SP1006 110 222 22 SP1006
+room SP1013 469 180 22 SP1013
+room SP1029 498 600 22 SP1029
+room SP1030B 294 716 22 SP1030B
+
+# place kind name x y radius tag
+place toilet Toilets_Gender_Neutral_L1 157 585 14 WC1G
+place toilet Toilets_Female_L1 528 794 14 WC1F
